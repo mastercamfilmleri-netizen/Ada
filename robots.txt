@@ -1,3 +1,38 @@
+# Ada Cam Filmi - https://adacamfilmi.com
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+# Google Gorseller
+User-agent: Googlebot-Image
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+# Yahoo
+User-agent: Slurp
+Allow: /
+
+# Yandex
+User-agent: YandexBot
+Allow: /
+
+# Yandex Gorseller
+User-agent: YandexImages
+Allow: /
+
+# Apple (Safari, Siri, Spotlight)
+User-agent: Applebot
+Allow: /
+
+# DuckDuckGo
+User-agent: DuckDuckBot
+Allow: /
+
+# Diger tum botlar
 User-agent: *
 Allow: /
 
